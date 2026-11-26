@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.env
+dist/
+e2e/node_modules/
+e2e/shots/
