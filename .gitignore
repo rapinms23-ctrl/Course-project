@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+e2e/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Builds & artifacts
+dist/
+frontend/dist/
+*.tsbuildinfo
+e2e/shots/
+
+# Environment & secrets
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
